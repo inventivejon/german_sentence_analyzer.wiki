@@ -47,3 +47,11 @@ Im Deutschen gibt es 4 Typen von Satzteilen:
   - Akkusativ
 - Adverbialbestimmung
 
+# Algorithmus zur Wortbestimmung
+## Zerlege den Text
+Zerlege den Text in Sätze. Hierzu wird der Text auf die Zeichen .!? durchsucht und dies jeweils als Satzende interpretiert. Die Zeichen werden dabei beim Satz gelassen sodass sie zur weiteren Analyse zur Verfügung stehen.
+
+Anschließend wird der Satz in Wörter aufgetrennt. Als Trennzeichen gelten hier: .!?,()<>"'. Auch hier werden die Trennzeichen als eigene Elemente des Satzes behalten.
+
+## Erstbestimmung mit DB
+Jedes Wort oder Satzzeichen wird in der Wort-Datenbank nachgeschlagen und jede mögliche Bedeutung vermerkt. Hiermit bauen wir unseren Optionenbaum auf.
