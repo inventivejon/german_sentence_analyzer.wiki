@@ -11,6 +11,10 @@ Flektierbar (Veränderlich):
   - Attributiv: Kasus + Numerus des Nomens
   - Prädikativ: ist <lemma>: Der Baum ist alt.
   - Nominalisiert: Wird wie ein Nomen gebraucht (auch erster Buchstabe Groß)
+  - Steigerunsformen:
+    - Positiv
+    - Komparativ
+    - Superlativ
 
 Nicht Flektierbar (Unveränderlich):
 - Adverbien
