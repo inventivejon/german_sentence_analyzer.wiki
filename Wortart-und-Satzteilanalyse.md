@@ -84,5 +84,6 @@ Die Regeln werden in einer Datenbank formuliert. Hierzu muss eine Beschreibungss
 - Außer als erstes Wort im Satz sind Adverbien immer klein geschrieben.
 - Das Imperativ Verb steht immer als erstes im Satz.
 - Nur beim Imperativ Höflichkeitsform wird das Personalpronomen genannt.
+- Eigennamen sind entweder Unbekannte Wörter oder Wörter in < bis >
 
 
