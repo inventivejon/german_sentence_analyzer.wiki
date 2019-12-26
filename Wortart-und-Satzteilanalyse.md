@@ -61,10 +61,10 @@ Aus dem Optionenbaum wird für jedes Wort der erste mögliche Eintrag gesetzt. S
 
 ## Puzzelstunde
 Natürlich ist das Ergebnis aus dem setzen der Anfangsposition mit hoher Wahrscheinlichkeit nicht die richtige Bestimmung. Wir benötigen einen Algorithmus der die richtigen Zweige aus dem Baum auswählt. Konkrekt heißt das, dass das Confidence-Level im Idealfall für alle Wörter 100% erreichen soll. Um entscheiden zu können welche Zweige am ehesten die richtigen sind werden Regeln benötigt. Diese Regeln definieren in erster Linie was womit wie zusammen passt. Ein Beispiel: Nach unbestimmter Artikel plural muss wenigstens Substantiv Plural folgen (potentiell mit adjektiven dazwischen). Es kann aber z.B. kein Verb folgen.
-Diese Regeln konnen kein erreichen von 100% Confidence garantieren. Allerdings sorgen sie für einen Ausschluss aller Optionen die keinen Sinn machen. Daher bleibt am Ende eine Anzahl an Kombinationsmöglichleoten übrig die dann auf den weiteren Abstraltionseben berücksichtigt werden müssen und eventuell weiter reduziert werden können.
+Diese Regeln konnen kein erreichen von 100% Confidence garantieren. Allerdings sorgen sie für einen Ausschluss aller Optionen die keinen Sinn machen. Daher bleibt am Ende eine Anzahl an Kombinationsmöglichleoten übrig die dann auf den weiteren Abstraktionsebenen berücksichtigt werden müssen und eventuell weiter reduziert werden können.
 
-Zusammengefasst: Unser Puzzlealgorithmus hat das Ziel das Confidencelevel für jedes Wort sowohl für Wortart als auch für Deklination/Konjugation soweot wie möglich zu erhöhen. Einträge die 100% erreicht haben werden als abgeschlossen betrachtet. Es werden iterationen durchgeführt bis der Algorithmus in einer Iteration keine Änderung mehr vorgenommen hat. 
+Zusammengefasst: Unser Puzzlealgorithmus hat das Ziel das Confidencelevel für jedes Wort sowohl für Wortart als auch für Deklination/Konjugation soweit wie möglich zu erhöhen. Einträge die 100% erreicht haben werden als abgeschlossen betrachtet. Es werden Iterationen durchgeführt bis der Algorithmus in einer Iteration keine Änderung mehr vorgenommen hat. 
 Achtung: Zusätzlich muss ein Max Iteration eingeführt werden um Sprünge um zwei Lösungswegen die zu einer Endlosschleife führen zu vermeiden.
-
+Die Regeln werden in einer Datenbank formuliert. Hierzu muss eine Beschreibungssprache für diese Regeln  entwickelt und entsprechend implementiert werden.
 
 
