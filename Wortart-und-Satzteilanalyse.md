@@ -20,9 +20,9 @@ Im Deutschen gibt es 4 Typen von Satzteilen:
 - Subjekt
 - Prädikat
 - Objekt
--- Nominativ
--- Dativ
--- Genitiv
--- Akkusativ
+  - Nominativ
+  - Dativ
+  - Genitiv
+  - Akkusativ
 - Adverbialbestimmung
 
