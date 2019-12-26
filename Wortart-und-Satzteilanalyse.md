@@ -19,6 +19,10 @@ Nicht Flektierbar (Unveränderlich):
 Im Deutschen gibt es 4 Typen von Satzteilen:
 - Subjekt
 - Prädikat
-- Object
+- Objekt
+-- Nominativ
+-- Dativ
+-- Genitiv
+-- Akkusativ
 - Adverbialbestimmung
 
