@@ -9,7 +9,7 @@ Flektierbar (Veränderlich):
 - Numerale
 - Adjektive
   - Attributiv
-  - Prädikativ
+  - Prädikativ: ist <lemma>: Der Baum ist alt.
   - Nominalisiert
 
 Nicht Flektierbar (Unveränderlich):
