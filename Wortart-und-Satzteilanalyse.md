@@ -8,7 +8,7 @@ Flektierbar (Veränderlich):
 - Pronomen
 - Numerale
 - Adjektive
-  - Attributiv
+  - Attributiv: Kasus + Numerus des Nomens
   - Prädikativ: ist <lemma>: Der Baum ist alt.
   - Nominalisiert
 
