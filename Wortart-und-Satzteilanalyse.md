@@ -67,4 +67,14 @@ Zusammengefasst: Unser Puzzlealgorithmus hat das Ziel das Confidencelevel für j
 Achtung: Zusätzlich muss ein Max Iteration eingeführt werden um Sprünge um zwei Lösungswegen die zu einer Endlosschleife führen zu vermeiden.
 Die Regeln werden in einer Datenbank formuliert. Hierzu muss eine Beschreibungssprache für diese Regeln  entwickelt und entsprechend implementiert werden.
 
+# Regeln
+- Ein Punkt steht immer am Ende eines Satzes
+- Ein Ausrufezeichen steht immer am Ende eines Satzes
+- Ein Fragezeichen steht immer am Ende eines Satzes
+- Jedes andere Zeichen außer Punkt, Ausrufezeichen und Fragezeichen steht nie am Ende eines Satzes.
+- Außer als erstes Wort im Satz sind Adjektive immer klein geschrieben
+- Substantive sind immer groß geschrieben.
+- Außer als erstes Wort im Satz sind Adverbien immer klein geschrieben.
+- Wenn das Verb als Imperativ benutzt werden kann und kein ** im Satz vorhanden ist, dann ist die Imperativ-Form richtig. Dies trifft ebenfalls zu wenn die Imperativform möglich ist und das ** nach dem Verb steht.
+
 
