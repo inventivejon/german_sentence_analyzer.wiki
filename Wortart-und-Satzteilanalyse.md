@@ -83,5 +83,6 @@ Die Regeln werden in einer Datenbank formuliert. Hierzu muss eine Beschreibungss
 - Substantive sind immer groß geschrieben.
 - Außer als erstes Wort im Satz sind Adverbien immer klein geschrieben.
 - Wenn das Verb als Imperativ benutzt werden kann und kein ** im Satz vorhanden ist, dann ist die Imperativ-Form richtig. Dies trifft ebenfalls zu wenn die Imperativform möglich ist und das ** nach dem Verb steht.
+- Das Imperativ Verb steht immer als erstes im Satz.
 
 
