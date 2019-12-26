@@ -54,4 +54,9 @@ Zerlege den Text in Sätze. Hierzu wird der Text auf die Zeichen .!? durchsucht 
 Anschließend wird der Satz in Wörter aufgetrennt. Als Trennzeichen gelten hier: .!?,()<>"'. Auch hier werden die Trennzeichen als eigene Elemente des Satzes behalten.
 
 ## Erstbestimmung mit DB
-Jedes Wort oder Satzzeichen wird in der Wort-Datenbank nachgeschlagen und jede mögliche Bedeutung vermerkt. Hiermit bauen wir unseren Optionenbaum auf.
+Jedes Wort oder Satzzeichen wird in der Wort-Datenbank nachgeschlagen und jede mögliche Bedeutung vermerkt. Hiermit bauen wir unseren Optionenbaum auf. Da die Datenbank case-sensitive ist und Substantive einen großen Anfangsbuchstaben haben wird jedes Wort einmal als komplett kleingeschrieben und zusätzlich mit dem ersten Buchstaben großgeschrieben in allen Tabellen gesucht. Das Ergebnis aus der Datenbank ist der jeweilige Typ (z.B. Substantiv genitiv singular).
+
+## Setzen der Anfangsposition
+Aus dem Optionenbaum wird für jedes Wort der erste mögliche Eintrag gesetzt. Sowohl für die Wortart als auch für die Deklination bzw. Konjugation wird eine Wahrscheinlichkeit vergeben basierend auf den möglichen Optionen. Wenn für ein Wort also auf Wortartebene fie Option Verb und Artikel verfügbar ist. So wird Verb initisö gewählt aber die Wahrscheinlichkeit beträgt nur 50% dass das richtig ist. Wenn für das Verb jetzt beispielsweise die Konjugation präsens_ich und Imperativ singular möglich ist so qird präsens_ich gesetzt. Aber ebenfalls nur mit einer Wahrschrinlichleit von 50%.
+
+
