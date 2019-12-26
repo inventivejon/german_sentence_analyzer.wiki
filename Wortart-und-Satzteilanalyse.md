@@ -8,6 +8,9 @@ Flektierbar (Veränderlich):
 - Pronomen
 - Numerale
 - Adjektive
+  - Attributiv
+  - Prädikativ
+  - Nominalisiert
 
 Nicht Flektierbar (Unveränderlich):
 - Adverbien
