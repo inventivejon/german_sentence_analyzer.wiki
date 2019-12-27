@@ -101,3 +101,6 @@ Regexunterstützung
 
 # Anwendung der Regeln
 Die Regeln werden als Aussagen hinterlegt. Auf jeden Satz werden die Regeln angewendet. Wenn die Aussage wahr ist dann muss keine Änderung erfolgen.
+
+## Prädikatenlogik
+Für die einfachen Regeln wird die Prädikatenlogik verwendet. Hierfür wird eine Grammatik-SQL-DB angelegt mit einer Tabelle in der diese Regeln als ein Tabelleneintrag formuliert sind.
