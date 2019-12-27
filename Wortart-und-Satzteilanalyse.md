@@ -86,4 +86,15 @@ Die Regeln werden in einer Datenbank formuliert. Hierzu muss eine Beschreibungss
 - Nur beim Imperativ Höflichkeitsform wird das Personalpronomen genannt.
 - Eigennamen sind entweder Unbekannte Wörter oder Wörter in < bis >
 
-
+# Abgeleitete Beschreibungselemente
+## Satzposition
+- Anfang
+- Ende
+- Irgendwo im Satz
+- Ein Wort vorher
+- Ein Wort nachher
+- Irgendwo vorher
+- Irgendwo nachher
+## Wortschema
+Regexunterstützung
+## 
