@@ -98,3 +98,6 @@ Die Regeln werden in einer Datenbank formuliert. Hierzu muss eine Beschreibungss
 ## Wortschema
 Regexunterstützung
 ## 
+
+# Anwendung der Regeln
+Die Regeln werden als Aussagen hinterlegt. Auf jeden Satz werden die Regeln angewendet. Wenn die Aussage wahr ist dann muss keine Änderung erfolgen.
