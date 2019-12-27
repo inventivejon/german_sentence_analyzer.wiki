@@ -114,7 +114,7 @@ Folgende Syntax wird innerhalb der Regeln verwendet:
 - Pos:<PosDetail> Position im Satz. Pos Detail kann hierbei folgende Werte annehmen.
   - [ Anfang
   - ] Ende
-  - * Jede Position
+  - (*) Jede Position
   - *| Jede Position vor dem aktuellen Wort.
   - |* Jede Position nach dem aktuellen Wort.
   - | Aktuelle Position
