@@ -104,3 +104,19 @@ Die Regeln werden als Aussagen hinterlegt. Auf jeden Satz werden die Regeln ange
 
 ## Prädikatenlogik
 Für die einfachen Regeln wird die Prädikatenlogik verwendet. Hierfür wird eine Grammatik-SQL-DB angelegt mit einer Tabelle in der jede Regel als ein Tabelleneintrag eingetragen ist.
+
+Folgende Syntax wird innerhalb der Regeln verwendet:
+- && und
+- || oder
+- () zur Priorisierung
+- ! negiert/nicht
+- <Wortart>:<Typ> Art des Wortes
+- Pos:<PosDetail> Position im Satz. Pos Detail kann hierbei folgende Werte annehmen.
+  - [ Anfang
+  - ] Ende
+  - * Jede Position
+  - *| Jede Position vor dem aktuellen Wort.
+  - |* Jede Position nach dem aktuellen Wort.
+  - | Aktuelle Position
+  - .| Direkt vor dem aktuellen Wort
+  - |. Direkt hinter dem aktuellen Wort
