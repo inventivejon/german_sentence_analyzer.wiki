@@ -54,6 +54,18 @@ Im Deutschen gibt es 4 Typen von Satzteilen:
   - Akkusativ
 - Adverbialbestimmung
 
+Appositionen sind Nominalphrasen, die postnominal als Supplemente einer Nominalphrase eingesetzt werden können, mit der sie meist in Numerus und Kasus übereinstimmen.
+Ludwig Wittgenstein, Spross einer reichen Industriellenfamilie
+
+Appositionen wirken stets als nicht-restriktive Zusatzinformationen. Sie unterscheiden sich darin von Namensbestandteilen wie
+
+Karl der Große
+Heinrich der Achte
+die restriktiv zu interpretieren sind.
+
+Andere Bezeichnungen
+Beisatz, Hauptwortbeifügung
+
 # Algorithmus zur Wortbestimmung
 ## Zerlege den Text
 Zerlege den Text in Sätze. Hierzu wird der Text auf die Zeichen .!? durchsucht und dies jeweils als Satzende interpretiert. Die Zeichen werden dabei beim Satz gelassen sodass sie zur weiteren Analyse zur Verfügung stehen.
